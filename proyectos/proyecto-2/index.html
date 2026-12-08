@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Cambia el nombre del proyecto aquí y en el <h1> -->
+  <title>Proyecto 2 · Pedro Matarrita</title>
+  <meta name="description" content="Descripción breve del proyecto 2">
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <header class="container">
+    <nav>
+      <a href="/" class="logo">PM</a>
+      <ul>
+        <li><a href="/#proyectos">Proyectos</a></li>
+        <li><a href="/#sobre-mi">Sobre mí</a></li>
+        <li><a href="/#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container project">
+    <a href="/#proyectos" class="back">&larr; Volver a proyectos</a>
+
+    <header class="project-header">
+      <h1>Proyecto 2</h1>
+      <p class="lead">Una o dos frases que resuman de qué trata el proyecto.</p>
+
+      <dl class="project-meta">
+        <div><dt>Rol</dt><dd>Tu rol</dd></div>
+        <div><dt>Año</dt><dd>2026</dd></div>
+        <div><dt>Herramientas</dt><dd>Herramienta A, Herramienta B</dd></div>
+      </dl>
+    </header>
+
+    <!-- Reemplaza el placeholder por: <img src="/assets/proyecto-2/portada.jpg" alt="Descripción de la imagen"> -->
+    <figure class="cover placeholder">Imagen de portada</figure>
+
+    <section>
+      <h2>Contexto</h2>
+      <p>¿Cuál era el problema o la oportunidad? ¿Para quién era?</p>
+    </section>
+
+    <section>
+      <h2>Proceso</h2>
+      <p>¿Cómo lo abordaste? Pasos, decisiones clave, bocetos o iteraciones.</p>
+      <div class="gallery">
+        <figure class="placeholder">Imagen</figure>
+        <figure class="placeholder">Imagen</figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>Resultado</h2>
+      <p>¿Qué se logró? Resultados, aprendizajes o impacto.</p>
+    </section>
+
+    <!-- Borra los enlaces que no apliquen -->
+    <p class="project-links">
+      <a href="#">Ver proyecto en vivo</a>
+      <a href="#">Ver código</a>
+    </p>
+
+    <nav class="project-nav">
+      <a href="/proyectos/proyecto-1/">Anterior: Proyecto 1</a>
+    </nav>
+  </main>
+
+  <footer class="container">
+    <p>&copy; <span id="year"></span> Pedro Matarrita</p>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

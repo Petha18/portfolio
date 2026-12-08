@@ -61,3 +61,66 @@ footer {
   color: var(--muted);
   font-size: 0.875rem;
 }
+
+/* Placeholders (reemplazar por imágenes reales) */
+.placeholder {
+  display: grid;
+  place-items: center;
+  margin: 0;
+  background: color-mix(in srgb, var(--fg) 6%, transparent);
+  border: 1px dashed color-mix(in srgb, var(--fg) 25%, transparent);
+  border-radius: 8px;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+/* Tarjetas de proyectos (portada) */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.card { color: var(--fg); }
+.card:hover { text-decoration: none; }
+.card:hover h3 { color: var(--accent); }
+.card-image { aspect-ratio: 4 / 3; }
+.card h3 { margin: 0.75rem 0 0.25rem; }
+.card p { margin: 0; color: var(--muted); }
+
+/* Página de proyecto */
+.back { display: inline-block; margin-top: 1rem; font-size: 0.875rem; }
+
+.project-header { padding: 3rem 0 2rem; }
+.project-header h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 0 0 0.5rem; }
+.lead { color: var(--muted); font-size: 1.125rem; margin: 0; }
+
+.project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem 3rem;
+  margin: 2rem 0 0;
+}
+.project-meta dt { color: var(--muted); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; }
+.project-meta dd { margin: 0.25rem 0 0; }
+
+.project img { max-width: 100%; height: auto; border-radius: 8px; display: block; }
+.cover { aspect-ratio: 16 / 9; }
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+.gallery .placeholder { aspect-ratio: 4 / 3; }
+
+.project-links { display: flex; flex-wrap: wrap; gap: 1.5rem; }
+
+.project-nav {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid color-mix(in srgb, var(--fg) 12%, transparent);
+}
